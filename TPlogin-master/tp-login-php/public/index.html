@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <div class="main-container">
+        <div class="login-wrapper">
+            <div class="panel-izquierdo">
+                <div class="logo">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <h2>UNIVERSIDAD NACIONAL<br>RAUL SCALABRINI ORTIZ<br>SAN ISIDRO</h2>
+                <h1>TP LOGIN</h1>
+            </div>
+
+            <div class="panel-derecho">
+                <h2>Hola!</h2>
+                <p>Ingresa tus credenciales</p>
+                <form action="login.php" method="post">
+                    <div class="input-group">
+                        <i class="fa-solid fa-envelope"></i>
+                        <input type="email" name="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="input-group">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password" name="password" placeholder="Password" required>
+                    </div>
+                    <button type="submit" class="login-button">Login</button>
+                </form>
+                <div class="links">
+                    <a href="recuperar.html">Olvidé mi contraseña</a>
+                    <p style="margin-top: 20px; color: #777;">
+                        No tienes cuenta? <a href="registro.html">Regístrate</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

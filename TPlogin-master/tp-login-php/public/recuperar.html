@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar Contraseña</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="main-container">
+        <div class="login-wrapper">
+            <div class="panel-izquierdo">
+                <div class="logo">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <h2>UNIVERSIDAD NACIONAL<br>RAUL SCALABRINI ORTIZ<br>SAN ISIDRO</h2>
+                <h1>TP LOGIN</h1>
+            </div>
+
+            <div class="panel-derecho">
+                <h2>Recupera tu contraseña</h2>
+                <p>Ingresa tu email y te enviaremos las instrucciones para restablecerla.</p>
+                <form action="reset_request.php" method="post">
+                    <div class="input-group">
+                        <i class="fa-solid fa-envelope"></i>
+                        <input type="email" name="email" placeholder="Email Address" required>
+                    </div>
+                    <button type="submit" class="login-button">Enviar enlace</button>
+                    <button type="button" class="login-button secondary" onclick="location.href='login.php'">Volver</button>
+                </form>
+                <div class="links">
+                    <p style="margin-top: 20px; color: #777;">
+                        Recordaste tu contraseña? <a href="index.html">Inicia sesión</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
